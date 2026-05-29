@@ -1,0 +1,47 @@
+<view class="page">
+  <view class="section panel">
+    <view class="title">我的</view>
+    <view class="subtitle">账号、数据来源和使用边界集中放在这里，方便测试和后续提审。</view>
+  </view>
+
+  <view class="section panel">
+    <view class="section-title">账号状态</view>
+    <view class="info-row">
+      <text>会话</text>
+      <text>{{session ? '本地开发会话已创建' : '尚未创建'}}</text>
+    </view>
+    <view class="info-row">
+      <text>本机志愿缓存</text>
+      <text>{{cacheCount}} 条</text>
+    </view>
+    <view class="info-row">
+      <text>账号报告</text>
+      <text>{{reportCount}} 份</text>
+    </view>
+    <view class="info-row">
+      <text>账号订单</text>
+      <text>{{orderCount}} 个</text>
+    </view>
+    <button class="secondary-button" bindtap="exportAccountData">导出账号数据摘要</button>
+    <button class="danger-button" bindtap="deleteAccountData">删除后端账号数据</button>
+    <button class="secondary-button" bindtap="clearLocalCache">清理本机缓存</button>
+  </view>
+
+  <view class="section panel">
+    <view class="section-title">数据来源</view>
+    <view class="paragraph">真实数据优先使用省级教育考试院、教育部、高校招生官网等官方来源。当前浙江数据已建立官方导入链路；其他省份正式发布前必须先完成规则和数据核验。</view>
+  </view>
+
+  <view class="section panel warning-panel">
+    <view class="section-title">免责声明</view>
+    <view class="warning-item">推荐结果仅供志愿填报参考，不构成录取承诺。</view>
+    <view class="warning-item">最终填报必须以当年省教育考试院招生计划、投档规则和高校招生章程为准。</view>
+    <view class="warning-item">若数据缺少学费、体检限制或特殊招生要求，本小程序不会给出确定结论。</view>
+  </view>
+
+  <view class="section panel">
+    <view class="section-title">隐私说明</view>
+    <view class="paragraph">测试版仅保存测算条件、收藏志愿、报告草稿和开发会话。正式上线前需补充完整隐私政策、用户协议、客服入口、数据删除通道和微信登录授权说明。</view>
+    <button class="secondary-button" bindtap="copyServiceInfo">复制客服占位信息</button>
+  </view>
+</view>

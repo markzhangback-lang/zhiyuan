@@ -1,0 +1,71 @@
+.saved-card {
+  margin-bottom: 18rpx;
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18rpx;
+}
+
+.order {
+  color: #2563eb;
+  font-size: 24rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.college-name {
+  color: #101828;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.college-meta,
+.detail {
+  color: #667085;
+  font-size: 24rpx;
+  line-height: 1.55;
+}
+
+.college-meta {
+  margin-top: 6rpx;
+}
+
+.detail {
+  margin-top: 20rpx;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8rpx;
+  margin: 20rpx 0;
+  padding: 18rpx;
+  border-radius: 10rpx;
+  background: #f8fafc;
+  color: #475467;
+  font-size: 24rpx;
+}
+
+.source-note {
+  margin-bottom: 18rpx;
+  color: #93370d;
+  font-size: 23rpx;
+  line-height: 1.5;
+}
+
+.sync-status {
+  margin-top: 12rpx;
+  color: #2563eb;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.remove-button {
+  border-radius: 10rpx;
+  background: #fff1f0;
+  color: #b42318;
+  font-weight: 700;
+}

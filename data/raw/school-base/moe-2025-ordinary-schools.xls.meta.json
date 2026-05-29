@@ -1,0 +1,12 @@
+{
+  "sourceId": "moe-2025-ordinary-schools",
+  "province": "全国",
+  "year": 2025,
+  "sourceName": "中华人民共和国教育部",
+  "sourceUrl": "https://hudong.moe.gov.cn/jyb_xxgk/s5743/s5744/202506/t20250627_1195683.html",
+  "downloadUrl": "https://hudong.moe.gov.cn/jyb_xxgk/s5743/s5744/202506/W020250729615142156867.xls",
+  "fetchedAt": "2026-05-27T07:10:04.085Z",
+  "targetOriginalPath": "data/raw/school-base/moe-2025-ordinary-schools.xls",
+  "byteLength": 445440,
+  "sha256": "af6f0192c29fb412b441fb55a13311479d08f861d68257960c5edb2e4dfb55af"
+}

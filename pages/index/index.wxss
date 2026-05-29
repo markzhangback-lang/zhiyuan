@@ -1,0 +1,78 @@
+.hero {
+  padding-top: 34rpx;
+  padding-bottom: 34rpx;
+}
+
+.first {
+  margin-top: 0;
+}
+
+.note {
+  background: #f8fafc;
+}
+
+.note-title {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #1d2939;
+  margin-bottom: 14rpx;
+}
+
+.note-row {
+  color: #667085;
+  font-size: 25rpx;
+  line-height: 1.7;
+}
+
+.readiness-status {
+  margin-top: 24rpx;
+  margin-bottom: 26rpx;
+  padding: 18rpx 20rpx;
+  border: 1rpx solid #e6eaf2;
+  border-radius: 8rpx;
+  background: #f8fafc;
+}
+
+.readiness-status.ready {
+  border-color: #abefc6;
+  background: #ecfdf3;
+}
+
+.readiness-status.limited {
+  border-color: #fedf89;
+  background: #fffbeb;
+}
+
+.readiness-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+  margin-bottom: 10rpx;
+}
+
+.readiness-title {
+  color: #1d2939;
+  font-size: 27rpx;
+  font-weight: 700;
+}
+
+.readiness-badge {
+  flex-shrink: 0;
+  padding: 4rpx 12rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.76);
+  color: #344054;
+  font-size: 22rpx;
+  line-height: 1.4;
+}
+
+.readiness-line {
+  color: #475467;
+  font-size: 24rpx;
+  line-height: 1.65;
+}
+
+.readiness-line.muted {
+  color: #667085;
+}

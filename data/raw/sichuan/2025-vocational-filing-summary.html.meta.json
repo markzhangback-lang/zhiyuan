@@ -1,0 +1,12 @@
+{
+  "sourceId": "sichuan-2025-vocational-filing-summary",
+  "province": "四川",
+  "year": 2025,
+  "sourceName": "四川省教育考试院",
+  "sourceUrl": "https://www.sceea.cn/Html/202508/Newsdetail_4427.html",
+  "downloadUrl": "https://www.sceea.cn/Html/202508/Newsdetail_4427.html",
+  "fetchedAt": "2026-05-29T03:31:13.470Z",
+  "targetOriginalPath": "data/raw/sichuan/2025-vocational-filing-summary.html",
+  "byteLength": 17085,
+  "sha256": "6304c96a1620e5970986f2def330915228c105b0d9a1f838949ce30ed7084006"
+}

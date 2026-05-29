@@ -1,0 +1,12 @@
+{
+  "sourceId": "zhejiang-2024-admission-book",
+  "province": "浙江",
+  "year": 2024,
+  "sourceName": "浙江省教育考试院",
+  "sourceUrl": "https://www.zjzs.net/attach/0/a9189771c9514010accbac9b2699af95.pdf",
+  "downloadUrl": "https://www.zjzs.net/attach/0/a9189771c9514010accbac9b2699af95.pdf",
+  "fetchedAt": "2026-05-27T02:23:26.058Z",
+  "targetOriginalPath": "data/raw/zhejiang/2024-admission-book.pdf",
+  "byteLength": 6391023,
+  "sha256": "18a03717b61ae3b318d2c81a9e6aa47bd085d2ef986989c6762f8bb26d5a55b8"
+}

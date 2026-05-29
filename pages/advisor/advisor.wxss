@@ -1,0 +1,73 @@
+.section-title {
+  color: #101828;
+  font-size: 30rpx;
+  font-weight: 700;
+  margin-bottom: 14rpx;
+}
+
+.question-input {
+  width: 100%;
+  min-height: 150rpx;
+  padding: 18rpx;
+  border: 1rpx solid #d7deea;
+  border-radius: 10rpx;
+  color: #101828;
+  font-size: 26rpx;
+  line-height: 1.55;
+}
+
+.quick-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10rpx;
+  margin-top: 16rpx;
+}
+
+.quick-button {
+  width: 100%;
+  min-height: 68rpx;
+  margin-top: 0;
+  padding: 0 18rpx;
+  font-size: 24rpx;
+  line-height: 68rpx;
+  text-align: left;
+}
+
+.source,
+.detail,
+.warning-item {
+  color: #667085;
+  font-size: 24rpx;
+  line-height: 1.6;
+}
+
+.answer-text {
+  color: #1d2939;
+  font-size: 27rpx;
+  line-height: 1.7;
+}
+
+.evidence-card {
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid #eef2f7;
+}
+
+.evidence-card:last-child {
+  border-bottom: 0;
+}
+
+.college-name {
+  color: #101828;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.warning-panel {
+  background: #fffbeb;
+  border-color: #fedf89;
+}
+
+.warning-item {
+  color: #7a2e0e;
+  margin-bottom: 8rpx;
+}

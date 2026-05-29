@@ -1,0 +1,12 @@
+{
+  "sourceId": "sichuan-2025-undergraduate-b-filing-summary",
+  "province": "四川",
+  "year": 2025,
+  "sourceName": "四川省教育考试院",
+  "sourceUrl": "https://www.sceea.cn/Html/202507/Newsdetail_4405.html",
+  "downloadUrl": "https://www.sceea.cn/Html/202507/Newsdetail_4405.html",
+  "fetchedAt": "2026-05-29T03:28:05.851Z",
+  "targetOriginalPath": "data/raw/sichuan/2025-undergraduate-b-filing-summary.html",
+  "byteLength": 20241,
+  "sha256": "0c281ccc863649aeff5be133676bc8a3a4d35805ff871034ed525f88a5b234c5"
+}

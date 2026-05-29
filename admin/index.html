@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>志愿填报数据管理</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5f7fb;
+      color: #172033;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+    header {
+      padding: 28px 36px;
+      background: #fff;
+      border-bottom: 1px solid #e6eaf2;
+    }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 0;
+    }
+    .sub {
+      margin-top: 8px;
+      color: #667085;
+      line-height: 1.55;
+    }
+    main {
+      padding: 24px 36px 48px;
+      display: grid;
+      gap: 18px;
+    }
+    section {
+      background: #fff;
+      border: 1px solid #e6eaf2;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .source-card {
+      border: 1px solid #e6eaf2;
+      border-radius: 8px;
+      padding: 14px;
+      background: #fbfcff;
+    }
+    .source-card strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+    .meta {
+      color: #667085;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 6px;
+      background: #eef4ff;
+      color: #1849a9;
+      font-size: 12px;
+      font-weight: 700;
+      margin: 4px 6px 0 0;
+    }
+    .badge.warn {
+      background: #fff7e6;
+      color: #b54708;
+    }
+    .badge.ready {
+      background: #ecfdf3;
+      color: #027a48;
+    }
+    .badge.partial {
+      background: #fff7e6;
+      color: #b54708;
+    }
+    .badge.planned {
+      background: #f2f4f7;
+      color: #475467;
+    }
+    a {
+      color: #1849a9;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    input,
+    select {
+      min-height: 40px;
+      padding: 0 12px;
+      border: 1px solid #d7deea;
+      border-radius: 8px;
+      background: #fff;
+      color: #172033;
+    }
+    button {
+      min-height: 40px;
+      padding: 0 14px;
+      border: 0;
+      border-radius: 8px;
+      background: #2563eb;
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: #eef4ff;
+      color: #1849a9;
+    }
+    pre {
+      max-height: 360px;
+      overflow: auto;
+      margin: 14px 0 0;
+      padding: 14px;
+      border-radius: 8px;
+      background: #101828;
+      color: #f2f4f7;
+      font-size: 12px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+    th,
+    td {
+      padding: 9px 8px;
+      border-bottom: 1px solid #eef2f7;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { color: #475467; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>志愿填报数据管理</h1>
+    <div class="sub">本地管理后台雏形，用于查看官方数据导入状态、抽查生成数据，并验证推荐接口。</div>
+  </header>
+
+  <main>
+    <section>
+      <h2>导入状态</h2>
+      <div id="sources" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>省份规则</h2>
+      <div id="provinceRules" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>省份发布就绪度</h2>
+      <div id="provinceReadiness" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>事实表</h2>
+      <div id="factTables" class="grid"></div>
+      <div id="factTablePreview"></div>
+    </section>
+
+    <section>
+      <h2>分段表复核进度</h2>
+      <div id="scoreSegmentReview" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>导入任务</h2>
+      <div id="tasks" class="grid"></div>
+      <pre id="taskOutput">等待运行任务</pre>
+    </section>
+
+    <section>
+      <h2>数据集统计</h2>
+      <div class="row">
+        <select id="statsDataset"></select>
+        <button id="loadStats">查看统计</button>
+        <button id="publishDataset" class="secondary">发布为当前数据集</button>
+      </div>
+      <pre id="statsOutput">等待加载</pre>
+    </section>
+
+    <section>
+      <h2>数据抽查</h2>
+      <div class="row">
+        <select id="queryDataset"></select>
+        <input id="keyword" value="浙江大学" placeholder="院校或专业关键词">
+        <button id="queryData">查询</button>
+      </div>
+      <div id="queryOutput"></div>
+    </section>
+
+    <section>
+      <h2>推荐接口验证</h2>
+      <div class="row">
+        <select id="recommendDataset"></select>
+        <input id="province" value="浙江" placeholder="省份">
+        <input id="subject" value="物理+化学" placeholder="选科">
+        <input id="score" value="612" placeholder="分数">
+        <input id="rank" value="22000" placeholder="位次">
+        <input id="interest" value="工科" placeholder="方向">
+        <button id="recommend">生成推荐</button>
+      </div>
+      <pre id="recommendOutput">等待调用</pre>
+    </section>
+  </main>
+
+  <script>
+    const datasets = [
+      "sample-2025",
+      "zhejiang-2024-admission-book",
+      "zhejiang-2025-admission-lines",
+      "zhejiang-2024-2025-merged-history",
+      "zhejiang-2024-2025-enriched"
+    ]
+
+    function option(value) {
+      return `<option value="${value}">${value}</option>`
+    }
+
+    function setDatasetOptions() {
+      document.querySelectorAll("select").forEach((select) => {
+        select.innerHTML = datasets.map(option).join("")
+      })
+      document.getElementById("recommendDataset").value = "sample-2025"
+      document.getElementById("statsDataset").value = "zhejiang-2024-2025-enriched"
+      document.getElementById("queryDataset").value = "zhejiang-2024-2025-enriched"
+    }
+
+    async function api(path, options) {
+      const response = await fetch(path, options)
+      if (!response.ok) {
+        throw new Error(await response.text())
+      }
+      return response.json()
+    }
+
+    function renderSources(data) {
+      const container = document.getElementById("sources")
+      const active = data.activeDataset
+      container.innerHTML = data.officialSources.map((source) => {
+        const statusClass = source.hasGeneratedData ? "" : "warn"
+        return `
+          <div class="source-card">
+            <strong>${source.id}</strong>
+            <div class="meta">${source.sourceName} · ${source.province} · ${source.year}</div>
+            ${source.id === active ? `<span class="badge">active</span>` : ""}
+            <span class="badge ${statusClass}">${source.status}</span>
+            <span class="badge">${source.validRecords || 0} 条</span>
+            <div class="meta">${source.scope || ""}</div>
+            <div class="meta">下一步：${(source.nextActions || []).join(" / ")}</div>
+            ${(source.blockingGaps || []).map((gap) => `<span class="badge warn">${gap}</span>`).join("")}
+          </div>
+        `
+      }).join("")
+    }
+
+    function renderProvinceRules(data) {
+      const container = document.getElementById("provinceRules")
+      container.innerHTML = data.provinces.map((rule) => {
+        const batch = rule.ordinaryBatch || {}
+        const statusClass = ["ready", "partial", "planned"].includes(rule.status) ? rule.status : "planned"
+        const sources = (rule.officialSources || []).map((source) => (
+          `<div class="meta"><a href="${source.url}" target="_blank" rel="noreferrer">${source.name}</a></div>`
+        )).join("")
+        return `
+          <div class="source-card">
+            <strong>${rule.province} ${rule.year}</strong>
+            <span class="badge ${statusClass}">${rule.status}</span>
+            <span class="badge">${rule.examModel || "未配置"}</span>
+            <div class="meta">志愿单位：${batch.volunteerUnit || "待整理"}</div>
+            <div class="meta">平行志愿数量：${batch.parallelVolunteerMax || "待确认"}</div>
+            <div class="meta">投档规则：${batch.filingRule || "待整理"}</div>
+            <div class="meta">已接入数据集：${(rule.implementedDatasets || []).join(" / ") || "暂无"}</div>
+            ${(rule.gaps || []).map((gap) => `<span class="badge warn">${gap}</span>`).join("")}
+            ${sources ? `<div style="margin-top:10px">${sources}</div>` : ""}
+          </div>
+        `
+      }).join("")
+    }
+
+    function renderFactTables(data) {
+      const container = document.getElementById("factTables")
+      container.innerHTML = data.factTables.map((table) => `
+        <div class="source-card">
+          <strong>${table.id}</strong>
+          <div class="meta">${table.sourceName} · ${table.province} · ${table.year}</div>
+          <span class="badge ${table.hasGeneratedData ? "ready" : "warn"}">${table.status}</span>
+          <span class="badge">${table.validRecords || 0} 条</span>
+          <div class="meta">${table.scope || ""}</div>
+          ${(table.blockingGaps || []).map((gap) => `<span class="badge warn">${gap}</span>`).join("")}
+          <div style="margin-top:10px">
+            <button class="secondary" data-fact-table-id="${table.id}">查看记录</button>
+          </div>
+        </div>
+      `).join("")
+
+      container.querySelectorAll("button[data-fact-table-id]").forEach((button) => {
+        button.addEventListener("click", () => loadFactTable(button.dataset.factTableId))
+      })
+    }
+
+    function renderProvinceReadiness(data) {
+      const container = document.getElementById("provinceReadiness")
+      container.innerHTML = data.provinces.map((item) => `
+        <div class="source-card">
+          <strong>${item.province} ${item.year}</strong>
+          <span class="badge ${item.releaseReady ? "ready" : item.recommendationReady ? "partial" : "warn"}">${item.status}</span>
+          <span class="badge ${item.recommendationReady ? "ready" : "warn"}">推荐${item.recommendationReady ? "可用" : "不可用"}</span>
+          <span class="badge ${item.releaseReady ? "ready" : "warn"}">发布${item.releaseReady ? "可用" : "不可用"}</span>
+          <div class="meta">阻塞项：${item.blockers.join(" / ") || "无"}</div>
+          ${item.checks.map((check) => `
+            <div class="meta">
+              ${check.passed ? "✓" : "!"} ${check.label}：${check.status}，${check.detail}
+            </div>
+          `).join("")}
+        </div>
+      `).join("")
+    }
+
+    async function loadFactTable(tableId) {
+      const data = await api(`/api/fact-tables/${encodeURIComponent(tableId)}`)
+      document.getElementById("factTablePreview").innerHTML = renderFactTable(data.records)
+    }
+
+    function renderFactTable(rows) {
+      if (!rows.length) return "<pre>无记录</pre>"
+      return `
+        <table>
+          <thead>
+            <tr><th>省份</th><th>年份</th><th>类别</th><th>科类</th><th>批次</th><th>控制线</th><th>来源</th></tr>
+          </thead>
+          <tbody>
+            ${rows.map((row) => `
+              <tr>
+                <td>${row.province || ""}</td>
+                <td>${row.year || ""}</td>
+                <td>${row.category || ""}</td>
+                <td>${row.subjectGroup || ""}</td>
+                <td>${row.batch || ""}</td>
+                <td>${row.controlScore || ""}</td>
+                <td>${row.sourceName || ""}</td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      `
+    }
+
+    function renderScoreSegmentReview(data) {
+      const container = document.getElementById("scoreSegmentReview")
+      container.innerHTML = data.items.map((item) => `
+        <div class="source-card">
+          <strong>${item.label}</strong>
+          <span class="badge ${item.remainingImages === 0 ? "ready" : "partial"}">${item.status}</span>
+          <span class="badge">${item.coveragePercent}%</span>
+          <div class="meta">图片：${item.reviewedImages}/${item.totalImages} 已复核，剩余 ${item.remainingImages}</div>
+          <div class="meta">结构化记录：${item.reviewedRecords} 条</div>
+          <div class="meta">已复核分数范围：${item.scoreRange.min || "-"}-${item.scoreRange.max || "-"}</div>
+          ${item.templatePath ? `<div class="meta">复核模板：${item.templatePath}</div>` : ""}
+          ${item.nextImage ? `<div class="meta">下一张：<a href="/${item.nextImage.localPath}" target="_blank" rel="noreferrer">${item.nextImage.localPath}</a></div>` : `<div class="meta">全部图片已复核</div>`}
+          ${(item.blockingGaps || []).map((gap) => `<span class="badge warn">${gap}</span>`).join("")}
+        </div>
+      `).join("")
+    }
+
+    function renderTable(rows) {
+      if (!rows.length) return "<pre>无结果</pre>"
+      return `
+        <table>
+          <thead>
+            <tr><th>院校</th><th>专业</th><th>选科</th><th>分数</th><th>位次</th><th>来源</th></tr>
+          </thead>
+          <tbody>
+            ${rows.map((row) => `
+              <tr>
+                <td>${row.name || ""}</td>
+                <td>${row.major || ""}</td>
+                <td>${row.subjectRequirement || ""}</td>
+                <td>${(row.scores || []).join("/")}</td>
+                <td>${(row.ranks || []).join("/")}</td>
+                <td>${row.sourceName || ""}</td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      `
+    }
+
+    async function init() {
+      setDatasetOptions()
+      const manifest = await api("/api/import-manifest")
+      renderSources(manifest)
+      const provinceRules = await api("/api/province-rules")
+      renderProvinceRules(provinceRules)
+      const provinceReadiness = await api("/api/province-readiness")
+      renderProvinceReadiness(provinceReadiness)
+      const factTables = await api("/api/fact-tables")
+      renderFactTables(factTables)
+      const reviewStatus = await api("/api/score-segment-review-status")
+      renderScoreSegmentReview(reviewStatus)
+      const taskData = await api("/api/tasks")
+      renderTasks(taskData.tasks)
+    }
+
+    function renderTasks(tasks) {
+      const container = document.getElementById("tasks")
+      container.innerHTML = tasks.map((task) => `
+        <div class="source-card">
+          <strong>${task.title}</strong>
+          <div class="meta">${task.description}</div>
+          <div class="meta">${task.command}</div>
+          ${task.lastRun ? `<span class="badge ${task.lastRun.status === "succeeded" ? "" : "warn"}">${task.lastRun.status}</span>` : `<span class="badge warn">not-run</span>`}
+          <div style="margin-top:10px">
+            <button class="secondary" data-task-id="${task.id}">运行</button>
+          </div>
+        </div>
+      `).join("")
+
+      container.querySelectorAll("button[data-task-id]").forEach((button) => {
+        button.addEventListener("click", () => runTask(button.dataset.taskId))
+      })
+    }
+
+    async function runTask(taskId) {
+      const output = document.getElementById("taskOutput")
+      output.textContent = `运行中：${taskId}`
+      try {
+        const result = await api(`/api/tasks/${encodeURIComponent(taskId)}/run`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: "{}"
+        })
+        output.textContent = JSON.stringify(result, null, 2)
+        const taskData = await api("/api/tasks")
+        renderTasks(taskData.tasks)
+      } catch (error) {
+        output.textContent = error.message
+      }
+    }
+
+    document.getElementById("loadStats").addEventListener("click", async () => {
+      const datasetId = document.getElementById("statsDataset").value
+      const stats = await api(`/api/datasets/${encodeURIComponent(datasetId)}/stats`)
+      document.getElementById("statsOutput").textContent = JSON.stringify(stats, null, 2)
+    })
+
+    document.getElementById("publishDataset").addEventListener("click", async () => {
+      const datasetId = document.getElementById("statsDataset").value
+      const result = await api(`/api/datasets/${encodeURIComponent(datasetId)}/publish`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: "{}"
+      })
+      document.getElementById("statsOutput").textContent = JSON.stringify(result, null, 2)
+      const manifest = await api("/api/import-manifest")
+      renderSources(manifest)
+    })
+
+    document.getElementById("queryData").addEventListener("click", async () => {
+      const datasetId = document.getElementById("queryDataset").value
+      const keyword = document.getElementById("keyword").value
+      const data = await api(`/api/datasets/${encodeURIComponent(datasetId)}/query?keyword=${encodeURIComponent(keyword)}&limit=20`)
+      document.getElementById("queryOutput").innerHTML = renderTable(data.results)
+    })
+
+    document.getElementById("recommend").addEventListener("click", async () => {
+      const body = {
+        datasetId: document.getElementById("recommendDataset").value,
+        province: document.getElementById("province").value,
+        subject: document.getElementById("subject").value,
+        score: Number(document.getElementById("score").value),
+        rank: Number(document.getElementById("rank").value),
+        interest: document.getElementById("interest").value,
+        limit: 10
+      }
+      const data = await api("/api/recommendations", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body)
+      })
+      document.getElementById("recommendOutput").textContent = JSON.stringify(data, null, 2)
+    })
+
+    init().catch((error) => {
+      document.body.insertAdjacentHTML("afterbegin", `<pre>${error.message}</pre>`)
+    })
+  </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<view class="page">
+  <view class="section panel hero">
+    <view class="title">高考志愿测算</view>
+    <view class="subtitle">按省份、选科、位次和方向生成冲稳保推荐。当前内置样例数据，后续可接入真实招生库。</view>
+  </view>
+
+  <view class="section panel">
+    <view class="field first">
+      <text class="label">报考省份</text>
+      <picker range="{{provinces}}" value="{{provinceIndex}}" bindchange="onProvinceChange">
+        <view class="picker">{{form.province}}</view>
+      </picker>
+    </view>
+
+    <view class="field">
+      <text class="label">选科组合</text>
+      <picker range="{{subjectOptions}}" value="{{subjectIndex}}" bindchange="onSubjectChange">
+        <view class="picker">{{form.subject}}</view>
+      </picker>
+    </view>
+
+    <view class="field">
+      <text class="label">高考分数</text>
+      <input class="input" type="number" placeholder="例如 612" value="{{form.score}}" bindinput="onScoreInput" />
+    </view>
+
+    <view class="field">
+      <text class="label">全省位次</text>
+      <input class="input" type="number" placeholder="例如 22800" value="{{form.rank}}" bindinput="onRankInput" />
+    </view>
+
+    <view class="field">
+      <text class="label">专业方向</text>
+      <picker range="{{interestOptions}}" value="{{interestIndex}}" bindchange="onInterestChange">
+        <view class="picker">{{form.interest}}</view>
+      </picker>
+    </view>
+
+    <view class="readiness-status {{readinessClass}}">
+      <view class="readiness-head">
+        <text class="readiness-title">省份数据状态</text>
+        <text class="readiness-badge">{{currentReadiness.status}}</text>
+      </view>
+      <view class="readiness-line">推荐：{{readinessRecommendationText}} · 发布：{{readinessReleaseText}}</view>
+      <view class="readiness-line muted">缺口：{{readinessBlockersText}}</view>
+    </view>
+
+    <button class="primary-button" bindtap="runRecommendation">生成推荐</button>
+  </view>
+
+  <view class="section panel note">
+    <view class="note-title">第一版测算规则</view>
+    <view class="note-row">位次优先：用近三年录取位次中枢判断风险。</view>
+    <view class="note-row">硬性过滤：省份、选科和专业方向不匹配时不推荐。</view>
+    <view class="note-row">风险分层：按位次差距自动分为冲、稳、保。</view>
+  </view>
+</view>

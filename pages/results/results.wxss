@@ -1,0 +1,141 @@
+.summary-main {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #111827;
+}
+
+.summary-sub {
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 25rpx;
+}
+
+.disclaimer {
+  background: #fffbeb;
+  border-color: #fedf89;
+}
+
+.disclaimer-title {
+  color: #93370d;
+  font-size: 26rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.disclaimer-text {
+  color: #7a2e0e;
+  font-size: 24rpx;
+  line-height: 1.6;
+}
+
+.data-quality {
+  margin-top: 14rpx;
+  padding-top: 12rpx;
+  border-top: 1rpx solid #fedf89;
+}
+
+.quality-row,
+.quality-warning {
+  color: #7a2e0e;
+  font-size: 23rpx;
+  line-height: 1.55;
+}
+
+.quality-warning {
+  margin-top: 6rpx;
+  font-weight: 600;
+}
+
+.control-lines,
+.score-segments {
+  margin-top: 10rpx;
+}
+
+.group-title {
+  margin: 18rpx 4rpx;
+  color: #1d2939;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.report-entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18rpx;
+  flex-wrap: wrap;
+}
+
+.report-title {
+  color: #101828;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.report-subtitle {
+  margin-top: 6rpx;
+  color: #667085;
+  font-size: 24rpx;
+  line-height: 1.45;
+}
+
+.report-button {
+  flex: 0 0 180rpx;
+  margin-top: 0;
+}
+
+.college-card {
+  margin-bottom: 18rpx;
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20rpx;
+}
+
+.college-name {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #101828;
+}
+
+.college-meta,
+.detail,
+.reason {
+  color: #667085;
+  font-size: 24rpx;
+  line-height: 1.55;
+}
+
+.college-meta {
+  margin-top: 6rpx;
+}
+
+.major {
+  margin-top: 22rpx;
+  color: #1d2939;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8rpx;
+  margin: 20rpx 0;
+  padding: 18rpx;
+  border-radius: 10rpx;
+  background: #f8fafc;
+  color: #475467;
+  font-size: 24rpx;
+}
+
+.tags {
+  margin-top: 16rpx;
+}
+
+.compact {
+  margin-top: 18rpx;
+}

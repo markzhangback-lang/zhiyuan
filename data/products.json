@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": "volunteer-report-basic",
+      "name": "志愿方案基础报告",
+      "type": "report",
+      "status": "preview",
+      "priceCents": 0,
+      "features": [
+        "冲稳保摘要",
+        "推荐理由",
+        "数据来源说明",
+        "风险提示"
+      ],
+      "futurePaidFeatures": [
+        "PDF 导出",
+        "完整专业组解释",
+        "家长分享链接",
+        "专家复核入口"
+      ]
+    }
+  ]
+}

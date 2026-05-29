@@ -1,0 +1,84 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="section panel empty">报告生成中...</view>
+
+  <view wx:elif="{{!report}}" class="section panel empty">暂无报告数据，请先生成推荐结果。</view>
+
+  <block wx:else>
+    <view class="section panel">
+      <view class="title">志愿方案基础报告</view>
+      <view class="subtitle">{{report.query.province}} · {{report.query.subject}} · {{report.query.rank}} 位</view>
+      <view class="report-meta">报告来源：{{source === 'remote' ? '后端报告接口' : '本地报告回退'}}</view>
+      <view class="report-meta">数据集：{{report.datasetId}}</view>
+      <view wx:if="{{report.dataQuality}}" class="report-meta">数据状态：{{report.dataQuality.status}}</view>
+      <view wx:if="{{report.dataQuality && report.dataQuality.provinceReadiness}}" class="report-meta">
+        省份就绪度：{{report.dataQuality.provinceReadiness.status}} · 推荐{{report.dataQuality.provinceReadiness.recommendationReady ? '可用' : '不可用'}} · 发布{{report.dataQuality.provinceReadiness.releaseReady ? '可用' : '未达标'}}
+      </view>
+      <view class="action-row">
+        <button class="secondary-button compact-button" loading="{{actionLoading}}" bindtap="copyShareText">复制分享文案</button>
+        <button class="secondary-button compact-button" loading="{{actionLoading}}" bindtap="copyExportText">复制报告正文</button>
+      </view>
+    </view>
+
+    <view class="section panel metrics-grid">
+      <view class="metric">
+        <view class="metric-value">{{report.summary.total}}</view>
+        <view class="metric-label">候选志愿</view>
+      </view>
+      <view class="metric">
+        <view class="metric-value reach">{{report.summary.reach}}</view>
+        <view class="metric-label">冲刺</view>
+      </view>
+      <view class="metric">
+        <view class="metric-value match">{{report.summary.match}}</view>
+        <view class="metric-label">稳妥</view>
+      </view>
+      <view class="metric">
+        <view class="metric-value safe">{{report.summary.safe}}</view>
+        <view class="metric-label">保底</view>
+      </view>
+    </view>
+
+    <view class="section panel">
+      <view class="section-title">报告结论</view>
+      <view wx:for="{{report.sections}}" wx:key="key" class="report-section">
+        <view class="section-subtitle">{{item.title}}</view>
+        <view class="paragraph">{{item.content}}</view>
+      </view>
+    </view>
+
+    <view class="section panel">
+      <view class="section-title">重点推荐</view>
+      <block wx:for="{{report.recommendations.match}}" wx:key="id">
+        <view class="report-card">
+          <view class="college-name">{{item.name}}</view>
+          <view class="detail">{{item.major}}</view>
+          <view class="detail">{{item.city}} · {{item.level}} · {{item.ownership}}</view>
+          <view class="reason">{{item.explanation || item.risk.reason}}</view>
+        </view>
+      </block>
+    </view>
+
+    <view class="section panel warning-panel">
+      <view class="section-title">风险提示</view>
+      <view wx:for="{{report.warnings}}" wx:key="*this" class="warning-item">{{item}}</view>
+    </view>
+
+    <view class="section panel payment-panel">
+      <view class="section-title">{{report.payment.productName}}</view>
+      <view class="paragraph">{{report.payment.note}}</view>
+      <view class="payment-status">状态：{{report.payment.status === 'preview' ? '预览版' : report.payment.status}}</view>
+      <button class="primary-button" bindtap="createOrderDraft">生成订单草稿</button>
+      <view wx:if="{{orderDraft}}" class="order-draft">
+        <view>订单：{{orderDraft.orderId}}</view>
+        <view>订单状态：{{orderDraft.status}}</view>
+        <view>支付状态：{{orderDraft.paymentStatus}}</view>
+        <view>{{orderDraft.note}}</view>
+        <button wx:if="{{orderDraft.status === 'draft'}}" class="secondary-button compact-button" loading="{{paymentLoading}}" bindtap="preparePayment">创建预支付</button>
+        <button wx:if="{{orderDraft.status === 'pending_payment'}}" class="secondary-button compact-button" loading="{{paymentLoading}}" bindtap="mockPayOrder">开发态确认支付</button>
+        <button wx:if="{{orderDraft.status === 'paid'}}" class="secondary-button compact-button" loading="{{refundLoading}}" bindtap="requestRefund">申请退款</button>
+        <button wx:if="{{orderDraft.status === 'refund_processing'}}" class="secondary-button compact-button" loading="{{refundLoading}}" bindtap="mockRefundOrder">开发态确认退款</button>
+        <button class="secondary-button compact-button" bindtap="refreshOrder">刷新订单状态</button>
+      </view>
+    </view>
+  </block>
+</view>

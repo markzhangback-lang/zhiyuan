@@ -1,0 +1,143 @@
+<view class="page">
+  <view wx:if="{{query}}" class="section panel summary">
+    <view class="summary-main">{{query.province}} · {{query.subject}} · {{query.rank}} 位</view>
+    <view class="summary-sub">分数 {{query.score}}，方向 {{query.interest}}</view>
+  </view>
+
+  <view class="section panel disclaimer">
+    <view class="disclaimer-title">数据与结果说明</view>
+    <view class="disclaimer-text">当前展示为 MVP 样例数据，正式版会展示省教育考试院或高校招生官网来源。推荐结果仅供参考，不构成录取承诺。</view>
+    <view class="disclaimer-text">测算来源：{{recommendationSource === 'remote' ? '后端推荐接口' : recommendationSource === 'local-fallback' ? '本地规则回退' : '本地规则'}}</view>
+    <view wx:if="{{recommendationMeta}}" class="data-quality">
+      <view class="quality-row">数据状态：{{recommendationMeta.status}}</view>
+      <view wx:if="{{recommendationMeta.provinceRule}}" class="quality-row">
+        省份规则：{{recommendationMeta.provinceRule.province}} {{recommendationMeta.provinceRule.year}} · {{recommendationMeta.provinceRule.examModel}} · {{recommendationMeta.provinceRule.status}}
+      </view>
+      <view wx:if="{{recommendationMeta.dataset}}" class="quality-row">
+        数据集：{{recommendationMeta.dataset.id}} · {{recommendationMeta.dataset.type}} · {{recommendationMeta.dataset.year}}
+      </view>
+      <view wx:if="{{recommendationMeta.provinceReadiness}}" class="quality-row">
+        省份就绪度：{{recommendationMeta.provinceReadiness.status}} · 推荐{{recommendationMeta.provinceReadiness.recommendationReady ? '可用' : '不可用'}} · 发布{{recommendationMeta.provinceReadiness.releaseReady ? '可用' : '未达标'}}
+      </view>
+      <view wx:if="{{recommendationMeta.provinceReadinessBlockersText}}" class="quality-row">
+        缺口：{{recommendationMeta.provinceReadinessBlockersText}}
+      </view>
+      <view wx:if="{{controlLines.length}}" class="control-lines">
+        <view class="quality-row">控制线参考</view>
+        <view wx:for="{{controlLines}}" wx:key="batch" class="quality-row">
+          {{item.subjectGroup}} {{item.batch}}：{{item.controlScore}} 分
+        </view>
+      </view>
+      <view wx:if="{{scoreSegments.length}}" class="score-segments">
+        <view class="quality-row">分段表参考</view>
+        <view wx:for="{{scoreSegments}}" wx:key="score" class="quality-row">
+          {{item.subjectGroup}} {{item.score}} 分：本分人数 {{item.count}}，累计 {{item.cumulative}}，已复核范围 {{item.reviewedRange}}
+        </view>
+      </view>
+      <view wx:for="{{recommendationWarnings}}" wx:key="*this" class="quality-warning">{{item}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{!query}}" class="section panel empty">
+    还没有测算条件，请先在“测算”页输入分数和位次。
+  </view>
+
+  <view wx:elif="{{groups.reach.length + groups.match.length + groups.safe.length === 0}}" class="section panel empty">
+    暂无匹配推荐。可以放宽专业方向，或检查省份、选科和位次。
+  </view>
+
+  <block wx:else>
+    <view class="section panel report-entry">
+      <view>
+        <view class="report-title">志愿方案报告</view>
+        <view class="report-subtitle">生成冲稳保摘要、数据来源、风险提示和推荐解释。</view>
+      </view>
+      <button class="secondary-button report-button" bindtap="openReport">查看报告</button>
+      <button class="secondary-button report-button" bindtap="openAdvisor">问顾问</button>
+    </view>
+
+    <view class="section">
+      <view class="group-title">冲刺志愿</view>
+      <block wx:for="{{groups.reach}}" wx:key="id">
+        <view class="college-card panel">
+          <view class="card-head">
+            <view>
+              <view class="college-name">{{item.name}}</view>
+              <view class="college-meta">{{item.city}} · {{item.level}} · {{item.ownership}}</view>
+            </view>
+            <text class="tag tag-reach">{{item.risk.label}}</text>
+          </view>
+          <view class="major">{{item.group}}</view>
+          <view class="detail">{{item.major}}</view>
+          <view class="metrics">
+            <view>近三年位次 {{item.rankBand}}</view>
+            <view>均分 {{item.averageScore}}</view>
+            <view>计划 {{item.planCount}} 人</view>
+            <view>数据 {{item.dataYear}} · {{item.sourceName}}</view>
+          </view>
+          <view class="reason">{{item.risk.reason}}</view>
+          <view class="tags">
+            <text wx:for="{{item.tags}}" wx:key="*this" class="tag">{{item}}</text>
+          </view>
+          <button class="secondary-button compact" data-id="{{item.id}}" bindtap="saveCollege">加入志愿表</button>
+        </view>
+      </block>
+    </view>
+
+    <view class="section">
+      <view class="group-title">稳妥志愿</view>
+      <block wx:for="{{groups.match}}" wx:key="id">
+        <view class="college-card panel">
+          <view class="card-head">
+            <view>
+              <view class="college-name">{{item.name}}</view>
+              <view class="college-meta">{{item.city}} · {{item.level}} · {{item.ownership}}</view>
+            </view>
+            <text class="tag tag-match">{{item.risk.label}}</text>
+          </view>
+          <view class="major">{{item.group}}</view>
+          <view class="detail">{{item.major}}</view>
+          <view class="metrics">
+            <view>近三年位次 {{item.rankBand}}</view>
+            <view>均分 {{item.averageScore}}</view>
+            <view>计划 {{item.planCount}} 人</view>
+            <view>数据 {{item.dataYear}} · {{item.sourceName}}</view>
+          </view>
+          <view class="reason">{{item.risk.reason}}</view>
+          <view class="tags">
+            <text wx:for="{{item.tags}}" wx:key="*this" class="tag">{{item}}</text>
+          </view>
+          <button class="secondary-button compact" data-id="{{item.id}}" bindtap="saveCollege">加入志愿表</button>
+        </view>
+      </block>
+    </view>
+
+    <view class="section">
+      <view class="group-title">保底志愿</view>
+      <block wx:for="{{groups.safe}}" wx:key="id">
+        <view class="college-card panel">
+          <view class="card-head">
+            <view>
+              <view class="college-name">{{item.name}}</view>
+              <view class="college-meta">{{item.city}} · {{item.level}} · {{item.ownership}}</view>
+            </view>
+            <text class="tag tag-safe">{{item.risk.label}}</text>
+          </view>
+          <view class="major">{{item.group}}</view>
+          <view class="detail">{{item.major}}</view>
+          <view class="metrics">
+            <view>近三年位次 {{item.rankBand}}</view>
+            <view>均分 {{item.averageScore}}</view>
+            <view>计划 {{item.planCount}} 人</view>
+            <view>数据 {{item.dataYear}} · {{item.sourceName}}</view>
+          </view>
+          <view class="reason">{{item.risk.reason}}</view>
+          <view class="tags">
+            <text wx:for="{{item.tags}}" wx:key="*this" class="tag">{{item}}</text>
+          </view>
+          <button class="secondary-button compact" data-id="{{item.id}}" bindtap="saveCollege">加入志愿表</button>
+        </view>
+      </block>
+    </view>
+  </block>
+</view>

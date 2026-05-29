@@ -1,0 +1,12 @@
+{
+  "sourceId": "sichuan-2025-control-lines",
+  "province": "四川",
+  "year": 2025,
+  "sourceName": "四川省教育考试院",
+  "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4332.html",
+  "downloadUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4332.html",
+  "fetchedAt": "2026-05-28T08:55:50.522Z",
+  "targetOriginalPath": "data/raw/sichuan/2025-control-lines.html",
+  "byteLength": 18846,
+  "sha256": "1cb8264210619ff1a18fc2589b3c5ad526732665853446cdbf429797c464f1c4"
+}

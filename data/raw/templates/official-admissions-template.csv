@@ -1,0 +1,2 @@
+id,province,name,city,level,ownership,group,major,subjectRequirement,batch,tuition,planCount,rank2023,rank2024,rank2025,score2023,score2024,score2025,tags,dataYear,sourceName,sourceUrl,sourceType,sourceNote
+zhejiang-demo-2025,浙江,示例大学,杭州,普通本科,公办,示例专业组,示例专业,不限,本科批,5000,100,30000,30500,31000,600,598,596,示例|演示,2025,官方来源示例,https://example.com,official,此行为字段示例，不能作为真实数据使用。

@@ -1,0 +1,12 @@
+{
+  "sourceId": "sichuan-2025-history-score-segments",
+  "province": "四川",
+  "year": 2025,
+  "sourceName": "四川省教育考试院",
+  "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+  "downloadUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+  "fetchedAt": "2026-05-28T15:30:26.333Z",
+  "targetOriginalPath": "data/raw/sichuan/2025-history-score-segments.html",
+  "byteLength": 16424,
+  "sha256": "15daaeae241a2d43ec67b9fc17b4f6ea6e886c9ec44e9229128f8f61bf79bfc1"
+}

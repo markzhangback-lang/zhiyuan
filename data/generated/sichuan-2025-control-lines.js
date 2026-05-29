@@ -1,0 +1,80 @@
+module.exports = [
+  {
+    "id": "sichuan-2025-history-undergraduate",
+    "province": "四川",
+    "year": 2025,
+    "category": "普通类",
+    "subjectGroup": "历史类",
+    "batch": "本科批次",
+    "controlScore": 467,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4332.html",
+    "sourceType": "official",
+    "sourceNote": "四川省2025年普通高校招生录取控制分数线"
+  },
+  {
+    "id": "sichuan-2025-history-vocational",
+    "province": "四川",
+    "year": 2025,
+    "category": "普通类",
+    "subjectGroup": "历史类",
+    "batch": "高职（专科）批次",
+    "controlScore": 150,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4332.html",
+    "sourceType": "official",
+    "sourceNote": "四川省2025年普通高校招生录取控制分数线"
+  },
+  {
+    "id": "sichuan-2025-history-special",
+    "province": "四川",
+    "year": 2025,
+    "category": "普通类",
+    "subjectGroup": "历史类",
+    "batch": "特殊类型招生录取控制分数线",
+    "controlScore": 533,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4332.html",
+    "sourceType": "official",
+    "sourceNote": "四川省2025年普通高校招生录取控制分数线"
+  },
+  {
+    "id": "sichuan-2025-physics-undergraduate",
+    "province": "四川",
+    "year": 2025,
+    "category": "普通类",
+    "subjectGroup": "物理类",
+    "batch": "本科批次",
+    "controlScore": 438,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4332.html",
+    "sourceType": "official",
+    "sourceNote": "四川省2025年普通高校招生录取控制分数线"
+  },
+  {
+    "id": "sichuan-2025-physics-vocational",
+    "province": "四川",
+    "year": 2025,
+    "category": "普通类",
+    "subjectGroup": "物理类",
+    "batch": "高职（专科）批次",
+    "controlScore": 150,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4332.html",
+    "sourceType": "official",
+    "sourceNote": "四川省2025年普通高校招生录取控制分数线"
+  },
+  {
+    "id": "sichuan-2025-physics-special",
+    "province": "四川",
+    "year": 2025,
+    "category": "普通类",
+    "subjectGroup": "物理类",
+    "batch": "特殊类型招生录取控制分数线",
+    "controlScore": 518,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4332.html",
+    "sourceType": "official",
+    "sourceNote": "四川省2025年普通高校招生录取控制分数线"
+  }
+]

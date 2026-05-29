@@ -1,0 +1,211 @@
+module.exports = [
+  {
+    "id": "sichuan-2025-physics-score-segments-image-1",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184111_2608.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-2",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184111_4725.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-3",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184111_6328.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-4",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184111_7773.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-5",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184111_9703.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-6",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184112_3180.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-7",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184112_5619.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-8",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184112_7044.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-9",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184112_8113.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-10",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184112_9858.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-11",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184113_1833.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-12",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184113_3434.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-13",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184113_4858.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-14",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184113_6818.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-15",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184113_8427.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-16",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184113_9541.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-17",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184114_1795.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-18",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184114_3382.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-physics-score-segments-image-19",
+    "sourceId": "sichuan-2025-physics-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4335.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625184114_5421.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考物理类成绩分段统计表官方图片源"
+  }
+]

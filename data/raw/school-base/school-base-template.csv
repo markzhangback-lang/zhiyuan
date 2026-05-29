@@ -1,0 +1,2 @@
+schoolCode,schoolName,province,city,educationLevel,ownership,authority,tags,sourceName,sourceUrl,sourceType,sourceNote
+0001,浙江大学,浙江,杭州,本科,公办,教育部,985|211|双一流,教育部全国普通高等学校名单,https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202506/t20250627_1195683.html,official,示例行。真实入库前需核验字段与官方名单一致。

@@ -1,0 +1,133 @@
+.report-meta {
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 24rpx;
+}
+
+.action-row {
+  display: flex;
+  gap: 16rpx;
+  margin-top: 18rpx;
+}
+
+.compact-button {
+  flex: 1;
+  min-height: 70rpx;
+  font-size: 24rpx;
+  line-height: 70rpx;
+  padding: 0 14rpx;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12rpx;
+}
+
+.metric {
+  padding: 18rpx 8rpx;
+  border-radius: 10rpx;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.metric-value {
+  color: #101828;
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.metric-value.reach {
+  color: #b42318;
+}
+
+.metric-value.match {
+  color: #b54708;
+}
+
+.metric-value.safe {
+  color: #027a48;
+}
+
+.metric-label {
+  margin-top: 6rpx;
+  color: #667085;
+  font-size: 22rpx;
+}
+
+.section-title {
+  color: #101828;
+  font-size: 30rpx;
+  font-weight: 700;
+  margin-bottom: 14rpx;
+}
+
+.section-subtitle {
+  color: #1d2939;
+  font-size: 26rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.paragraph,
+.warning-item,
+.payment-status {
+  color: #667085;
+  font-size: 25rpx;
+  line-height: 1.65;
+}
+
+.report-section {
+  margin-bottom: 18rpx;
+}
+
+.report-card {
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid #eef2f7;
+}
+
+.report-card:last-child {
+  border-bottom: 0;
+}
+
+.college-name {
+  color: #101828;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.detail,
+.reason {
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 24rpx;
+  line-height: 1.55;
+}
+
+.warning-panel {
+  background: #fffbeb;
+  border-color: #fedf89;
+}
+
+.warning-item {
+  color: #7a2e0e;
+  margin-bottom: 8rpx;
+}
+
+.payment-panel {
+  background: #f8fafc;
+}
+
+.order-draft {
+  margin-top: 18rpx;
+  padding: 18rpx;
+  border-radius: 10rpx;
+  background: #ffffff;
+  color: #667085;
+  font-size: 24rpx;
+  line-height: 1.6;
+}
+
+.order-draft .compact-button {
+  margin-top: 14rpx;
+}

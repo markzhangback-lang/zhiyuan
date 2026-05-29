@@ -1,0 +1,45 @@
+.section-title {
+  color: #101828;
+  font-size: 30rpx;
+  font-weight: 700;
+  margin-bottom: 14rpx;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20rpx;
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid #eef2f7;
+  color: #475467;
+  font-size: 25rpx;
+}
+
+.info-row:last-child {
+  border-bottom: 0;
+}
+
+.paragraph,
+.warning-item {
+  color: #667085;
+  font-size: 25rpx;
+  line-height: 1.65;
+}
+
+.danger-button {
+  margin-top: 18rpx;
+  border-radius: 10rpx;
+  background: #fff1f0;
+  color: #b42318;
+  font-weight: 700;
+}
+
+.warning-panel {
+  background: #fffbeb;
+  border-color: #fedf89;
+}
+
+.warning-item {
+  color: #7a2e0e;
+  margin-bottom: 8rpx;
+}

@@ -1,0 +1,37 @@
+<view class="page">
+  <view class="section panel">
+    <view class="title">志愿顾问</view>
+    <view wx:if="{{query}}" class="subtitle">{{query.province}} · {{query.subject}} · {{query.rank}} 位</view>
+    <view wx:else class="subtitle">先生成推荐结果，再让顾问基于结构化数据回答。</view>
+  </view>
+
+  <view class="section panel">
+    <view class="section-title">问题</view>
+    <textarea class="question-input" value="{{question}}" maxlength="120" bindinput="onQuestionInput" placeholder="例如：我应该保留几条保底志愿？" />
+    <view class="quick-row">
+      <button wx:for="{{quickQuestions}}" wx:key="*this" class="secondary-button quick-button" data-question="{{item}}" bindtap="useQuickQuestion">{{item}}</button>
+    </view>
+    <button class="primary-button" loading="{{loading}}" bindtap="ask">询问顾问</button>
+  </view>
+
+  <view wx:if="{{answer}}" class="section panel">
+    <view class="section-title">回答</view>
+    <view class="source">来源：{{source === 'remote' ? '结构化数据顾问接口' : '本地回退规则'}}</view>
+    <view class="answer-text">{{answer.answer}}</view>
+  </view>
+
+  <view wx:if="{{answer && answer.evidence.length}}" class="section panel">
+    <view class="section-title">证据项</view>
+    <view wx:for="{{answer.evidence}}" wx:key="id" class="evidence-card">
+      <view class="college-name">{{item.name}}</view>
+      <view class="detail">{{item.major}}</view>
+      <view class="detail">{{item.city}} · {{item.level}} · {{item.ownership}}</view>
+      <view class="detail">位次区间 {{item.rankBand}} · 数据 {{item.sourceName}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{answer && answer.limitations.length}}" class="section panel warning-panel">
+    <view class="section-title">边界</view>
+    <view wx:for="{{answer.limitations}}" wx:key="*this" class="warning-item">{{item}}</view>
+  </view>
+</view>

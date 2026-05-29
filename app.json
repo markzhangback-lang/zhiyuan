@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/results/results",
+    "pages/report/report",
+    "pages/advisor/advisor",
+    "pages/saved/saved",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "navigationBarTitleText": "志愿填报助手",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f7fb"
+  },
+  "tabBar": {
+    "color": "#6b7280",
+    "selectedColor": "#2563eb",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "测算"
+      },
+      {
+        "pagePath": "pages/results/results",
+        "text": "推荐"
+      },
+      {
+        "pagePath": "pages/advisor/advisor",
+        "text": "顾问"
+      },
+      {
+        "pagePath": "pages/saved/saved",
+        "text": "志愿表"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

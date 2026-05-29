@@ -1,0 +1,200 @@
+module.exports = [
+  {
+    "id": "sichuan-2025-history-score-segments-image-1",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183923_5099.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-2",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183923_6884.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-3",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183923_8309.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-4",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183923_9726.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-5",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183924_1441.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-6",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183924_3319.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-7",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183924_4558.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-8",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183924_5637.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-9",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183924_7246.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-10",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183924_8314.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-11",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183924_9730.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-12",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183925_1081.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-13",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183925_2694.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-14",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183925_4476.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-15",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183925_5893.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-16",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183925_6974.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-17",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183925_8686.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  },
+  {
+    "id": "sichuan-2025-history-score-segments-image-18",
+    "sourceId": "sichuan-2025-history-score-segments",
+    "province": "四川",
+    "year": 2025,
+    "sourceName": "四川省教育考试院",
+    "sourceUrl": "https://www.sceea.cn/Html/202506/Newsdetail_4334.html",
+    "imageUrl": "https://www.sceea.cn/Upload/image/20250625/20250625183926_0811.jpg",
+    "sourceType": "official-image",
+    "sourceNote": "四川 2025 普通高考历史类成绩分段统计表官方图片源"
+  }
+]
